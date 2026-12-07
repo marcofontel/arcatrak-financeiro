@@ -1,0 +1,43 @@
+plugins {
+    id "java"
+    id "application"
+}
+
+repositories {
+    mavenCentral()
+}
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_17
+    targetCompatibility = JavaVersion.VERSION_17
+}
+
+application {
+    mainClass = "org.arcatrak.financeiro.Main"
+}
+
+ext {
+    guiceVersion = "7.0.0"
+    jettyVersion = "11.0.24"
+    jerseyVersion = "3.1.10"
+    jacksonVersion = "2.18.2"
+    swaggerVersion = "2.2.25"
+}
+
+dependencies {
+    implementation "com.google.inject:guice:$guiceVersion"
+    implementation "org.eclipse.jetty:jetty-server:$jettyVersion"
+    implementation "org.eclipse.jetty:jetty-servlet:$jettyVersion"
+    implementation "org.glassfish.jersey.core:jersey-server:$jerseyVersion"
+    implementation "org.glassfish.jersey.inject:jersey-hk2:$jerseyVersion"
+    implementation "org.glassfish.jersey.containers:jersey-container-servlet:$jerseyVersion"
+    implementation "org.glassfish.jersey.media:jersey-media-json-jackson:$jerseyVersion"
+    implementation "com.fasterxml.jackson.core:jackson-databind:$jacksonVersion"
+    implementation "com.fasterxml.jackson.datatype:jackson-datatype-jsr310:$jacksonVersion"
+    implementation "com.h2database:h2:2.3.232"
+    implementation "com.mysql:mysql-connector-j:9.7.0"
+    implementation "com.zaxxer:HikariCP:6.2.1"
+    implementation "org.slf4j:slf4j-jdk14:2.0.16"
+    implementation "io.swagger.core.v3:swagger-jaxrs2-jakarta:$swaggerVersion"
+    implementation "org.webjars:swagger-ui:5.17.14"
+}

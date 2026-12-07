@@ -1,0 +1,24 @@
+target
+.classpath
+.project
+.settings
+.idea
+*.iml
+.DS_Store
+.gradle
+out
+build
+.vscode
+bin
+data
+
+# Credenciais: o arquivo real fica so na maquina; o modelo e application.properties.example
+src/main/resources/application.properties
+application.properties
+
+# Dados reais de clientes/veiculos
+real-clientes.json
+real-veiculos.json
+
+# Tem credencial real do arcatrak-server
+seed-clientes-bloqueados.py
